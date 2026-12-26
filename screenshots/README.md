@@ -10,6 +10,6 @@ Recommended evidence:
 Suggested filenames:
 - `![alt text](<Screenshot 2026-12-26 212751.png>)`
 - `![alt text](<Screenshot 2026-12-26 212833.png>)`
-- `03_github_repository.png`
+- `![alt text](<Screenshot 2026-12-26 214254-1.png>)`
 
 Do not use sample or fabricated screenshots as proof of your own activity.
